@@ -110,6 +110,17 @@ Photos can be captured without enabling geotagging.
 - GPS metadata is added to supported JPEG images when geotagging is enabled and a location is available.
 - PNG images do not use the same EXIF GPS workflow.
 
+---
+
+## 📄 License
+
+This project is licensed under the **MIT License**.
+
+You are free to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of this project, subject to the conditions of the MIT License.
+
+See the [LICENSE](LICENSE) file for the full license text.
+
+---
 ## Releases
 
 See the [GitHub Releases](../../releases) page for version history and available builds.
